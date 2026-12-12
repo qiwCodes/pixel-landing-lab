@@ -1,0 +1,15 @@
+{
+  "name": "pixel-landing-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test",
+    "train": "node train.mjs",
+    "stress": "node stress.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

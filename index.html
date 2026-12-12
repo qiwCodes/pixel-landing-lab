@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#17172d">
+  <meta name="description" content="เปรียบเทียบเครื่องบินพิกเซลก่อนและหลังฝึกโครงข่ายประสาทบนด่านเดียวกัน แล้วลองลงจอดด้วยตัวเอง">
+  <title>Pixel Landing Lab · สนามบินพิกเซล</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main>
+  <header>
+    <div class="brand">
+      <svg width="56" height="48" viewBox="0 0 28 24" aria-hidden="true" shape-rendering="crispEdges">
+        <path fill="#ffbc80" d="M0 4h3v2H0zm3 10h5v2H3zm2 5h9v2H5zM22 0h2v2h2v2h-2v2h-2V4h-2V2h2z"/>
+        <path fill="#f57971" d="M1 7h4v2h3v3H3v-2H1zm6-3h5v1h4v3h-6V7H7zm6 7h9v3h-3v3h-3v2h-5v-2h2z"/>
+        <path fill="#fff2d2" d="M5 11h4V9h5V7h5V5h5v1h2v4h-2v2h-5v1h-5v1H7v-1H5z"/>
+        <path fill="#73dacf" d="M17 7h4v2h-4zm-4 2h2v2h-2z"/>
+        <path fill="#ffbc80" d="M24 6h2v2h2v2h-4z"/>
+      </svg>
+      <div><h1>Pixel Landing Lab</h1><p>เครื่องบินลำเดิม พอฝึก AI แล้วจะลงจอดได้ไหม?</p></div>
+    </div>
+    <nav aria-label="โหมดการเล่น">
+      <button id="compare" aria-pressed="true">ก่อน vs หลังฝึก</button>
+      <button id="manual" aria-pressed="false">ลองบินเอง</button>
+    </nav>
+  </header>
+  <div id="loading" role="status">กำลังเตรียมรันเวย์…</div>
+  <div id="app" hidden>
+    <section class="scenes" aria-label="รันเวย์จำลอง">
+      <article id="panelA">
+        <div class="caption"><strong><i></i><span id="nameA">ก่อนฝึก</span></strong><small id="labelA">ค่าน้ำหนักสุ่ม</small></div>
+        <canvas width="960" height="540" id="before" aria-label="เครื่องบินก่อนฝึก"></canvas>
+        <div class="telemetry"><output id="statusA" aria-live="polite"></output><span id="gaugeA"></span></div>
+      </article>
+      <article id="panelB">
+        <div class="caption"><strong><i></i><span id="nameB">หลังฝึก</span></strong><label id="labelB">รุ่น <select id="gen" aria-label="เลือกรุ่นที่ต้องการเปรียบเทียบ"></select></label></div>
+        <canvas width="960" height="540" id="after" aria-label="เครื่องบินหลังฝึก"></canvas>
+        <div class="telemetry"><output id="statusB" aria-live="polite"></output><span id="gaugeB"></span></div>
+      </article>
+    </section>
+    <div id="instructions" hidden>
+      <button id="lift">กดค้างเพื่อเพิ่มแรงยก</button>
+      <p>กด <kbd>Space</kbd> หรือ <kbd>↑</kbd> ค้างเพื่อเพิ่มแรงยก · ปล่อยเพื่อลดระดับ</p>
+    </div>
+    <section class="transport" aria-label="ควบคุมการจำลอง">
+      <button id="play" class="fill" aria-label="พัก"></button>
+      <button id="reset" title="เล่นด่านเดิมใหม่" aria-label="เล่นด่านเดิมใหม่">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M4 10a8 8 0 1 1 .7 6M4 3v7h7"/></svg>
+      </button>
+      <div class="seek"><input type="range" id="timeline" min="0" max="1" value="0" aria-label="ตำแหน่งเวลา"><time id="clock"></time></div>
+      <button id="speed" title="ความเร็วการเล่น">1×</button>
+      <div class="seed"><label for="seed">SEED</label><select id="seed" aria-label="เลือกด่าน"></select></div>
+      <button id="next">เปลี่ยนด่าน <span aria-hidden="true">→</span></button>
+    </section>
+    <div class="guide"><p id="rule"></p><span id="wind"></span></div>
+    <section class="training" aria-label="ผลการฝึกจริง">
+      <div class="results">
+        <h2>ลงจอดสำเร็จ <span>· ด่านที่ไม่เคยฝึก</span></h2>
+        <div class="scores">
+          <div><small>ก่อนฝึก</small><b id="initialScore"></b></div>
+          <span class="arrow" aria-hidden="true">→</span>
+          <div><small>หลังฝึก</small><b id="trainedScore"></b></div>
+        </div>
+      </div>
+      <div class="history">
+        <h2>ระหว่างฝึก <span id="generations"></span></h2>
+        <div class="plot"><canvas id="chart" width="900" height="120" role="img"></canvas></div>
+        <div class="axis"><span id="firstGen"></span><span id="chartLabel"></span><span id="lastGen"></span></div>
+      </div>
+    </section>
+    <p id="stress"></p><footer><span>เกมจำลองแบบพิกเซล ไม่ใช่แบบจำลองการบินจริง</span><span>LETS ME DEV &nbsp; / &nbsp; PIXEL LANDING LAB</span></footer>
+  </div>
+  <noscript>เปิด JavaScript เพื่อเริ่มเกมจำลอง</noscript>
+</main>
+<script type="module" src="./game.mjs"></script>
+</body>
+</html>

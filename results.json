@@ -1,0 +1,693 @@
+{
+  "searchSeed": 20261212,
+  "population": 48,
+  "generations": 40,
+  "baseline": "highest training fitness among generation 0 random candidates",
+  "selection": "training-only elitism; holdout not used for fitness or champion selection",
+  "demoChoice": "first held-out crash-to-landing pair, if any; illustration only",
+  "train": {
+    "seeds": [
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011,
+      1012,
+      1013,
+      1014,
+      1015,
+      1016,
+      1017,
+      1018,
+      1019,
+      1020,
+      1021,
+      1022,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1032
+    ],
+    "initial": {
+      "landed": 5,
+      "crashed": 27,
+      "missed": 0,
+      "total": 32,
+      "rate": 0.15625
+    },
+    "trained": {
+      "landed": 32,
+      "crashed": 0,
+      "missed": 0,
+      "total": 32,
+      "rate": 1
+    }
+  },
+  "holdout": {
+    "seeds": [
+      7001,
+      7002,
+      7003,
+      7004,
+      7005,
+      7006,
+      7007,
+      7008,
+      7009,
+      7010,
+      7011,
+      7012,
+      7013,
+      7014,
+      7015,
+      7016,
+      7017,
+      7018,
+      7019,
+      7020,
+      7021,
+      7022,
+      7023,
+      7024,
+      7025,
+      7026,
+      7027,
+      7028,
+      7029,
+      7030,
+      7031,
+      7032,
+      7033,
+      7034,
+      7035,
+      7036,
+      7037,
+      7038,
+      7039,
+      7040,
+      7041,
+      7042,
+      7043,
+      7044,
+      7045,
+      7046,
+      7047,
+      7048,
+      7049,
+      7050,
+      7051,
+      7052,
+      7053,
+      7054,
+      7055,
+      7056,
+      7057,
+      7058,
+      7059,
+      7060,
+      7061,
+      7062,
+      7063,
+      7064,
+      7065,
+      7066,
+      7067,
+      7068,
+      7069,
+      7070,
+      7071,
+      7072,
+      7073,
+      7074,
+      7075,
+      7076,
+      7077,
+      7078,
+      7079,
+      7080,
+      7081,
+      7082,
+      7083,
+      7084,
+      7085,
+      7086,
+      7087,
+      7088,
+      7089,
+      7090,
+      7091,
+      7092,
+      7093,
+      7094,
+      7095,
+      7096,
+      7097,
+      7098,
+      7099,
+      7100
+    ],
+    "initial": {
+      "landed": 4,
+      "crashed": 89,
+      "missed": 7,
+      "total": 100,
+      "rate": 0.04
+    },
+    "trained": {
+      "landed": 100,
+      "crashed": 0,
+      "missed": 0,
+      "total": 100,
+      "rate": 1
+    }
+  },
+  "pairs": [
+    {
+      "seed": 7001,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7002,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7003,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7004,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7005,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7006,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7007,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7008,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7009,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7010,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7011,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7012,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7013,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7014,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7015,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7016,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7017,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7018,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7019,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7020,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7021,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7022,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7023,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7024,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7025,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7026,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7027,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7028,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7029,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7030,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7031,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7032,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7033,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7034,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7035,
+      "initial": "landed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7036,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7037,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7038,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7039,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7040,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7041,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7042,
+      "initial": "landed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7043,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7044,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7045,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7046,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7047,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7048,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7049,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7050,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7051,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7052,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7053,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7054,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7055,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7056,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7057,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7058,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7059,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7060,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7061,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7062,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7063,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7064,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7065,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7066,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7067,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7068,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7069,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7070,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7071,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7072,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7073,
+      "initial": "landed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7074,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7075,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7076,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7077,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7078,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7079,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7080,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7081,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7082,
+      "initial": "landed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7083,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7084,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7085,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7086,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7087,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7088,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7089,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7090,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7091,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7092,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7093,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7094,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7095,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7096,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7097,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7098,
+      "initial": "missed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7099,
+      "initial": "crashed",
+      "trained": "landed"
+    },
+    {
+      "seed": 7100,
+      "initial": "missed",
+      "trained": "landed"
+    }
+  ],
+  "demoSeed": 7001,
+  "demoSeeds": [
+    7001,
+    7002,
+    7003,
+    7004,
+    7005,
+    7006,
+    7007,
+    7008,
+    7009,
+    7010,
+    7011,
+    7012
+  ]
+}

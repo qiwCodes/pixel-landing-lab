@@ -1,0 +1,39 @@
+{
+  "suite": "additional fixed seeds; used only after weights were frozen",
+  "range": [
+    9001,
+    10000
+  ],
+  "initial": {
+    "landed": 32,
+    "crashed": 902,
+    "missed": 66,
+    "total": 1000,
+    "rate": 0.032,
+    "fitness": 32.36868248346489
+  },
+  "trained": {
+    "landed": 998,
+    "crashed": 2,
+    "missed": 0,
+    "total": 1000,
+    "rate": 0.998,
+    "fitness": 998.766204036187
+  },
+  "failed": [
+    {
+      "seed": 9290,
+      "status": "crashed",
+      "tick": 175,
+      "x": 600.0992676779238,
+      "vy": 1.3520450598330063
+    },
+    {
+      "seed": 9622,
+      "status": "crashed",
+      "tick": 156,
+      "x": 565.8337821420946,
+      "vy": 1.205578399082153
+    }
+  ]
+}
