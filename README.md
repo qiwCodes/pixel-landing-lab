@@ -2,7 +2,7 @@
 
 **One runway. The same starting conditions. Can a tiny neural network figure out a softer landing?**
 
-![Actual gameplay captured from the browser demo](gameplay.png)
+![Animated gameplay: identical start and wind, before training on the left and after on the right](gameplay.gif)
 
 Pixel Landing Lab is an original side-by-side arcade experiment. Watch the initial and trained policies fly the same seed, scrub to touchdown, or take the controls yourself. A failed attempt ends with a cartoon pixel burst.
 
